@@ -1,4 +1,4 @@
-
+ 
 import{faker} from '@faker-js/faker';
 
 const firstName = faker.person.firstName()
@@ -14,3 +14,5 @@ console.log(password)
 console.log(email)
 console.log('email')
 console.log('email')
+
+password="b5e4a1280b2e49aaa55dea762c20109d"
